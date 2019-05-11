@@ -14,6 +14,8 @@ Referências: [link](https://pt.wikipedia.org/wiki/Resta_um)
 
 ## Linguagem de Estados
 
+
+
 ````
 Restam 31
    0 1 2 3 4 5 6
